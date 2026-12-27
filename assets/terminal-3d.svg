@@ -1,36 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320">
   <defs>
     <linearGradient id="tBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070B1E"/>
-      <stop offset="100%" stop-color="#0F1533"/>
+      <stop offset="0%" stop-color="#1A1233"/>
+      <stop offset="100%" stop-color="#100B22"/>
     </linearGradient>
     <linearGradient id="tBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.75"/>
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.82"/>
+      <stop offset="50%" stop-color="#6E57B5" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#D8B4FE" stop-opacity="0.7"/>
     </linearGradient>
     <linearGradient id="tDepthRight" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1E1B4B"/>
-      <stop offset="100%" stop-color="#090D22"/>
+      <stop offset="0%" stop-color="#281C4D"/>
+      <stop offset="100%" stop-color="#110B24"/>
     </linearGradient>
     <linearGradient id="tDepthBot" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0A1935"/>
-      <stop offset="100%" stop-color="#1E123B"/>
+      <stop offset="0%" stop-color="#160F2E"/>
+      <stop offset="100%" stop-color="#241845"/>
     </linearGradient>
     <linearGradient id="tSheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.09"/>
+      <stop offset="50%" stop-color="#EDE9FE" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="tGlow" cx="87%" cy="52%" r="28%">
-      <stop offset="0%" stop-color="#7B2FF7" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#7B2FF7" stop-opacity="0"/>
+    <radialGradient id="tGlow" cx="87%" cy="52%" r="30%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="tClip">
-      <rect x="24" y="20" width="936" height="266" rx="18"/>
+      <rect x="24" y="20" width="936" height="266" rx="14"/>
     </clipPath>
     <style>
       .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, 'Courier New', monospace; font-size: 14.5px; }
+      .serif { font-family: 'Georgia', 'Times New Roman', serif; }
       @keyframes floatCard {
         0%, 100% { transform: translateY(0px); }
         50% { transform: translateY(-6px); }
@@ -43,68 +44,71 @@
         0% { transform: translateX(-260px) skewX(-20deg); }
         100% { transform: translateX(1200px) skewX(-20deg); }
       }
-      .card-float { animation: floatCard 5.5s ease-in-out infinite; }
+      .card-float { animation: floatCard 5.8s ease-in-out infinite; }
       .cursor { animation: blink 1.1s steps(1) infinite; }
-      .sheen { animation: sheenMove 8s ease-in-out infinite; }
+      .sheen { animation: sheenMove 8.5s ease-in-out infinite; }
     </style>
   </defs>
 
-  <ellipse cx="500" cy="306" rx="440" ry="8" fill="#00D9FF" opacity="0.12">
-    <animate attributeName="rx" values="445;415;445" dur="5.5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.14;0.07;0.14" dur="5.5s" repeatCount="indefinite"/>
+  <ellipse cx="500" cy="306" rx="440" ry="8" fill="#A78BFA" opacity="0.14">
+    <animate attributeName="rx" values="445;415;445" dur="5.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.16;0.08;0.16" dur="5.8s" repeatCount="indefinite"/>
   </ellipse>
 
   <g class="card-float">
-    <polygon points="960,34 976,46 976,282 960,286" fill="url(#tDepthRight)" stroke="#7B2FF7" stroke-opacity="0.35" stroke-width="0.8"/>
-    <polygon points="38,286 960,286 976,282 54,298" fill="url(#tDepthBot)" stroke="#00D9FF" stroke-opacity="0.3" stroke-width="0.8"/>
+    <polygon points="960,32 976,44 976,280 960,286" fill="url(#tDepthRight)" stroke="#6E57B5" stroke-opacity="0.4" stroke-width="0.8"/>
+    <polygon points="38,286 960,286 976,280 54,298" fill="url(#tDepthBot)" stroke="#A78BFA" stroke-opacity="0.32" stroke-width="0.8"/>
 
     <g clip-path="url(#tClip)">
-      <rect x="24" y="20" width="936" height="266" rx="18" fill="url(#tBg)"/>
-      <rect x="24" y="20" width="936" height="266" rx="18" fill="url(#tGlow)"/>
+      <rect x="24" y="20" width="936" height="266" rx="14" fill="url(#tBg)"/>
+      <rect x="24" y="20" width="936" height="266" rx="14" fill="url(#tGlow)"/>
       <rect class="sheen" x="24" y="20" width="180" height="266" fill="url(#tSheen)"/>
 
-      <rect x="24" y="20" width="936" height="44" fill="#0B132B" fill-opacity="0.9"/>
-      <line x1="24" y1="64" x2="960" y2="64" stroke="#00D9FF" stroke-opacity="0.22" stroke-width="1"/>
+      <!-- System Window Title Bar -->
+      <rect x="24" y="20" width="936" height="44" fill="#231944" fill-opacity="0.65"/>
+      <line x1="24" y1="64" x2="960" y2="64" stroke="#C4B5FD" stroke-opacity="0.28" stroke-width="1"/>
 
-      <circle cx="52" cy="42" r="5.5" fill="#FF5F56"/>
-      <circle cx="71" cy="42" r="5.5" fill="#FFBD2E"/>
-      <circle cx="90" cy="42" r="5.5" fill="#27C93F"/>
+      <!-- Info Icon Box + Title -->
+      <rect x="44" y="32" width="20" height="20" rx="4" fill="none" stroke="#C4B5FD" stroke-width="1.2"/>
+      <text x="54" y="46.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#EDE9FE">i</text>
+      <text x="76" y="47" class="mono" font-size="13" font-weight="600" fill="#EDE9FE" letter-spacing="2">DEVELOPER INFO  ·  <tspan fill="#B4A9D6">profile.ts</tspan></text>
 
-      <text x="118" y="47" class="mono" font-size="13" fill="#94A3B8">~/joe/<tspan fill="#00F0FF">profile.ts</tspan></text>
-
-      <rect x="854" y="30" width="84" height="24" rx="12" fill="#052E1C" stroke="#10B981" stroke-opacity="0.55" stroke-width="1"/>
-      <circle cx="868" cy="42" r="3.5" fill="#10B981">
-        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" repeatCount="indefinite"/>
+      <!-- Live Indicator -->
+      <rect x="852" y="30" width="88" height="24" rx="12" fill="#2E2059" stroke="#C4B5FD" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="867" cy="42" r="3.4" fill="#EDE9FE">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
       </circle>
-      <text x="878" y="46" class="mono" font-size="11" font-weight="700" fill="#34D399">ACTIVE</text>
+      <text x="878" y="46" class="mono" font-size="11" font-weight="700" fill="#EDE9FE">ONLINE</text>
 
-      <text x="52" y="96" class="mono"><tspan fill="#C084FC">const</tspan> <tspan fill="#00F0FF">joe</tspan> <tspan fill="#94A3B8">=</tspan> <tspan fill="#F8FAFC">{</tspan></text>
-      <text x="74" y="121" class="mono"><tspan fill="#7DD3FC">name</tspan><tspan fill="#94A3B8">:</tspan>      <tspan fill="#A7F3D0">"Jothiram (Joe)"</tspan><tspan fill="#94A3B8">,</tspan></text>
-      <text x="74" y="146" class="mono"><tspan fill="#7DD3FC">role</tspan><tspan fill="#94A3B8">:</tspan>      <tspan fill="#A7F3D0">"Frontend Developer &amp; B.E. CS/Math Student"</tspan><tspan fill="#94A3B8">,</tspan></text>
-      <text x="74" y="171" class="mono"><tspan fill="#7DD3FC">focus</tspan><tspan fill="#94A3B8">:</tspan>     <tspan fill="#F8FAFC">[</tspan><tspan fill="#A7F3D0">"Full-Stack"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#A7F3D0">"DSA"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#A7F3D0">"Applied AI"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#A7F3D0">"3D UI"</tspan><tspan fill="#F8FAFC">]</tspan><tspan fill="#94A3B8">,</tspan></text>
-      <text x="74" y="196" class="mono"><tspan fill="#7DD3FC">highlight</tspan><tspan fill="#94A3B8">:</tspan> <tspan fill="#FDE68A">"SIH FL — 2nd Place (Team Powerhouse)"</tspan><tspan fill="#94A3B8">,</tspan></text>
-      <text x="74" y="221" class="mono"><tspan fill="#7DD3FC">motto</tspan><tspan fill="#94A3B8">:</tspan>     <tspan fill="#F472B6">"Learn. Build. Innovate. Repeat."</tspan></text>
-      <text x="52" y="246" class="mono"><tspan fill="#F8FAFC">};</tspan></text>
-      <text x="52" y="270" class="mono" fill="#64748B">&gt; joe.build(<tspan fill="#00F0FF">"the_future"</tspan>);</text>
-      <rect class="cursor" x="282" y="256" width="9" height="17" rx="1.5" fill="#00F0FF"/>
+      <!-- Inner double outline for system modal vibe -->
+      <rect x="34" y="72" width="916" height="204" rx="8" fill="#1C1438" fill-opacity="0.45" stroke="#6E57B5" stroke-opacity="0.32" stroke-width="0.9"/>
 
-      <line x1="772" y1="78" x2="772" y2="270" stroke="#7B2FF7" stroke-opacity="0.22" stroke-dasharray="4 6"/>
-      <ellipse cx="870" cy="165" rx="60" ry="18" fill="none" stroke="#A855F7" stroke-opacity="0.38" stroke-width="1" transform="rotate(-22 870 165)"/>
-      <line stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.78" stroke-linecap="round"><animate attributeName="x1" values="845;857;870;883;895;903;907;906;898;886;870;854;840;832;831;836;845" dur="11s" repeatCount="indefinite"/><animate attributeName="y1" values="149;152;156;160;160;157;149;138;126;118;114;116;123;132;140;145;149" dur="11s" repeatCount="indefinite"/><animate attributeName="x2" values="895;904;909;908;900;886;870;854;842;834;833;837;845;857;870;883;895" dur="11s" repeatCount="indefinite"/><animate attributeName="y2" values="149;145;140;132;123;116;114;118;126;138;149;157;160;160;156;152;149" dur="11s" repeatCount="indefinite"/></line>
-      <line stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.78" stroke-linecap="round"><animate attributeName="x1" values="895;904;909;908;900;886;870;854;842;834;833;837;845;857;870;883;895" dur="11s" repeatCount="indefinite"/><animate attributeName="y1" values="149;145;140;132;123;116;114;118;126;138;149;157;160;160;156;152;149" dur="11s" repeatCount="indefinite"/><animate attributeName="x2" values="897;907;913;914;906;890;870;850;834;825;824;830;842;855;870;884;897" dur="11s" repeatCount="indefinite"/><animate attributeName="y2" values="198;197;193;185;172;157;147;146;154;169;185;198;205;206;203;200;198" dur="11s" repeatCount="indefinite"/></line>
-      <line stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.78" stroke-linecap="round"><animate attributeName="x1" values="897;907;913;914;906;890;870;850;834;825;824;830;842;855;870;884;897" dur="11s" repeatCount="indefinite"/><animate attributeName="y1" values="198;197;193;185;172;157;147;146;154;169;185;198;205;206;203;200;198" dur="11s" repeatCount="indefinite"/><animate attributeName="x2" values="843;856;870;885;898;910;916;915;906;890;870;850;834;826;827;833;843" dur="11s" repeatCount="indefinite"/><animate attributeName="y2" values="198;200;203;206;205;198;185;169;154;146;147;157;172;185;193;197;198" dur="11s" repeatCount="indefinite"/></line>
-      <line stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.78" stroke-linecap="round"><animate attributeName="x1" values="843;856;870;885;898;910;916;915;906;890;870;850;834;826;827;833;843" dur="11s" repeatCount="indefinite"/><animate attributeName="y1" values="198;200;203;206;205;198;185;169;154;146;147;157;172;185;193;197;198" dur="11s" repeatCount="indefinite"/><animate attributeName="x2" values="845;857;870;883;895;903;907;906;898;886;870;854;840;832;831;836;845" dur="11s" repeatCount="indefinite"/><animate attributeName="y2" values="149;152;156;160;160;157;149;138;126;118;114;116;123;132;140;145;149" dur="11s" repeatCount="indefinite"/></line>
-      <line stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.78" stroke-linecap="round"><animate attributeName="x1" values="838;831;831;836;845;857;870;883;895;903;907;906;900;887;870;852;838" dur="11s" repeatCount="indefinite"/><animate attributeName="y1" values="125;132;140;149;160;170;176;177;172;162;149;135;123;117;116;120;125" dur="11s" repeatCount="indefinite"/><animate attributeName="x2" values="902;888;870;853;840;834;833;837;845;857;870;883;895;904;909;909;902" dur="11s" repeatCount="indefinite"/><animate attributeName="y2" values="125;120;116;117;123;135;149;162;172;177;176;170;160;149;140;132;125" dur="11s" repeatCount="indefinite"/></line>
-      <line stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.78" stroke-linecap="round"><animate attributeName="x1" values="902;888;870;853;840;834;833;837;845;857;870;883;895;904;909;909;902" dur="11s" repeatCount="indefinite"/><animate attributeName="y1" values="125;120;116;117;123;135;149;162;172;177;176;170;160;149;140;132;125" dur="11s" repeatCount="indefinite"/><animate attributeName="x2" values="905;890;870;850;834;825;824;829;840;854;870;885;898;908;913;913;905" dur="11s" repeatCount="indefinite"/><animate attributeName="y2" values="188;184;179;173;172;176;185;197;207;213;215;211;205;198;193;190;188" dur="11s" repeatCount="indefinite"/></line>
-      <line stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.78" stroke-linecap="round"><animate attributeName="x1" values="905;890;870;850;834;825;824;829;840;854;870;885;898;908;913;913;905" dur="11s" repeatCount="indefinite"/><animate attributeName="y1" values="188;184;179;173;172;176;185;197;207;213;215;211;205;198;193;190;188" dur="11s" repeatCount="indefinite"/><animate attributeName="x2" values="835;827;827;832;842;855;870;886;900;911;916;915;906;890;870;850;835" dur="11s" repeatCount="indefinite"/><animate attributeName="y2" values="188;190;193;198;205;211;215;213;207;197;185;176;172;173;179;184;188" dur="11s" repeatCount="indefinite"/></line>
-      <line stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.78" stroke-linecap="round"><animate attributeName="x1" values="835;827;827;832;842;855;870;886;900;911;916;915;906;890;870;850;835" dur="11s" repeatCount="indefinite"/><animate attributeName="y1" values="188;190;193;198;205;211;215;213;207;197;185;176;172;173;179;184;188" dur="11s" repeatCount="indefinite"/><animate attributeName="x2" values="838;831;831;836;845;857;870;883;895;903;907;906;900;887;870;852;838" dur="11s" repeatCount="indefinite"/><animate attributeName="y2" values="125;132;140;149;160;170;176;177;172;162;149;135;123;117;116;120;125" dur="11s" repeatCount="indefinite"/></line>
-      <line stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.78" stroke-linecap="round"><animate attributeName="x1" values="845;857;870;883;895;903;907;906;898;886;870;854;840;832;831;836;845" dur="11s" repeatCount="indefinite"/><animate attributeName="y1" values="149;152;156;160;160;157;149;138;126;118;114;116;123;132;140;145;149" dur="11s" repeatCount="indefinite"/><animate attributeName="x2" values="838;831;831;836;845;857;870;883;895;903;907;906;900;887;870;852;838" dur="11s" repeatCount="indefinite"/><animate attributeName="y2" values="125;132;140;149;160;170;176;177;172;162;149;135;123;117;116;120;125" dur="11s" repeatCount="indefinite"/></line>
-      <line stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.78" stroke-linecap="round"><animate attributeName="x1" values="895;904;909;908;900;886;870;854;842;834;833;837;845;857;870;883;895" dur="11s" repeatCount="indefinite"/><animate attributeName="y1" values="149;145;140;132;123;116;114;118;126;138;149;157;160;160;156;152;149" dur="11s" repeatCount="indefinite"/><animate attributeName="x2" values="902;888;870;853;840;834;833;837;845;857;870;883;895;904;909;909;902" dur="11s" repeatCount="indefinite"/><animate attributeName="y2" values="125;120;116;117;123;135;149;162;172;177;176;170;160;149;140;132;125" dur="11s" repeatCount="indefinite"/></line>
-      <line stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.78" stroke-linecap="round"><animate attributeName="x1" values="897;907;913;914;906;890;870;850;834;825;824;830;842;855;870;884;897" dur="11s" repeatCount="indefinite"/><animate attributeName="y1" values="198;197;193;185;172;157;147;146;154;169;185;198;205;206;203;200;198" dur="11s" repeatCount="indefinite"/><animate attributeName="x2" values="905;890;870;850;834;825;824;829;840;854;870;885;898;908;913;913;905" dur="11s" repeatCount="indefinite"/><animate attributeName="y2" values="188;184;179;173;172;176;185;197;207;213;215;211;205;198;193;190;188" dur="11s" repeatCount="indefinite"/></line>
-      <line stroke="#00F0FF" stroke-width="1.3" stroke-opacity="0.78" stroke-linecap="round"><animate attributeName="x1" values="843;856;870;885;898;910;916;915;906;890;870;850;834;826;827;833;843" dur="11s" repeatCount="indefinite"/><animate attributeName="y1" values="198;200;203;206;205;198;185;169;154;146;147;157;172;185;193;197;198" dur="11s" repeatCount="indefinite"/><animate attributeName="x2" values="835;827;827;832;842;855;870;886;900;911;916;915;906;890;870;850;835" dur="11s" repeatCount="indefinite"/><animate attributeName="y2" values="188;190;193;198;205;211;215;213;207;197;185;176;172;173;179;184;188" dur="11s" repeatCount="indefinite"/></line>
-      <text x="870" y="248" text-anchor="middle" class="mono" font-size="11" fill="#64748B" letter-spacing="1.4">STATUS: SHIPPING</text>
+      <text x="54" y="102" class="mono"><tspan fill="#A78BFA">const</tspan> <tspan fill="#EDE9FE">joe</tspan> <tspan fill="#B4A9D6">=</tspan> <tspan fill="#F5F3FF">{</tspan></text>
+      <text x="76" y="127" class="mono"><tspan fill="#C4B5FD">name</tspan><tspan fill="#B4A9D6">:</tspan>      <tspan fill="#F5F3FF">"Jothiram (Joe)"</tspan><tspan fill="#B4A9D6">,</tspan></text>
+      <text x="76" y="152" class="mono"><tspan fill="#C4B5FD">role</tspan><tspan fill="#B4A9D6">:</tspan>      <tspan fill="#F5F3FF">"Frontend Developer &amp; B.E. CS/Math Student"</tspan><tspan fill="#B4A9D6">,</tspan></text>
+      <text x="76" y="177" class="mono"><tspan fill="#C4B5FD">focus</tspan><tspan fill="#B4A9D6">:</tspan>     <tspan fill="#B4A9D6">[</tspan><tspan fill="#D8B4FE">"Full-Stack"</tspan><tspan fill="#B4A9D6">, </tspan><tspan fill="#D8B4FE">"DSA"</tspan><tspan fill="#B4A9D6">, </tspan><tspan fill="#D8B4FE">"Applied AI"</tspan><tspan fill="#B4A9D6">, </tspan><tspan fill="#D8B4FE">"3D UI"</tspan><tspan fill="#B4A9D6">]</tspan><tspan fill="#B4A9D6">,</tspan></text>
+      <text x="76" y="202" class="mono"><tspan fill="#C4B5FD">highlight</tspan><tspan fill="#B4A9D6">:</tspan> <tspan fill="#EDE9FE">"SIH FL — 2nd Place (Team Powerhouse)"</tspan><tspan fill="#B4A9D6">,</tspan></text>
+      <text x="76" y="227" class="mono"><tspan fill="#C4B5FD">motto</tspan><tspan fill="#B4A9D6">:</tspan>     <tspan fill="#A78BFA">"Learn. Build. Innovate. Repeat."</tspan></text>
+      <text x="54" y="252" class="mono"><tspan fill="#F5F3FF">};</tspan>  <tspan fill="#7E73A6">&gt; joe.build("the_future");</tspan></text>
+      <rect class="cursor" x="312" y="238" width="8.5" height="17" rx="1.5" fill="#EDE9FE"/>
+
+      <line x1="772" y1="84" x2="772" y2="264" stroke="#6E57B5" stroke-opacity="0.32" stroke-dasharray="4 6"/>
+      <ellipse cx="870" cy="165" rx="60" ry="18" fill="none" stroke="#C4B5FD" stroke-opacity="0.4" stroke-width="1" transform="rotate(-22 870 165)"/>
+      <line stroke="#EDE9FE" stroke-width="1.2" stroke-opacity="0.72" stroke-linecap="round"><animate attributeName="x1" values="845;857;870;883;895;903;907;906;898;886;870;854;840;832;831;836;845" dur="12s" repeatCount="indefinite"/><animate attributeName="y1" values="149;152;156;160;160;157;149;138;126;118;114;116;123;132;140;145;149" dur="12s" repeatCount="indefinite"/><animate attributeName="x2" values="895;904;909;908;900;886;870;854;842;834;833;837;845;857;870;883;895" dur="12s" repeatCount="indefinite"/><animate attributeName="y2" values="149;145;140;132;123;116;114;118;126;138;149;157;160;160;156;152;149" dur="12s" repeatCount="indefinite"/></line>
+      <line stroke="#EDE9FE" stroke-width="1.2" stroke-opacity="0.72" stroke-linecap="round"><animate attributeName="x1" values="895;904;909;908;900;886;870;854;842;834;833;837;845;857;870;883;895" dur="12s" repeatCount="indefinite"/><animate attributeName="y1" values="149;145;140;132;123;116;114;118;126;138;149;157;160;160;156;152;149" dur="12s" repeatCount="indefinite"/><animate attributeName="x2" values="897;907;913;914;906;890;870;850;834;825;824;830;842;855;870;884;897" dur="12s" repeatCount="indefinite"/><animate attributeName="y2" values="198;197;193;185;172;157;147;146;154;169;185;198;205;206;203;200;198" dur="12s" repeatCount="indefinite"/></line>
+      <line stroke="#EDE9FE" stroke-width="1.2" stroke-opacity="0.72" stroke-linecap="round"><animate attributeName="x1" values="897;907;913;914;906;890;870;850;834;825;824;830;842;855;870;884;897" dur="12s" repeatCount="indefinite"/><animate attributeName="y1" values="198;197;193;185;172;157;147;146;154;169;185;198;205;206;203;200;198" dur="12s" repeatCount="indefinite"/><animate attributeName="x2" values="843;856;870;885;898;910;916;915;906;890;870;850;834;826;827;833;843" dur="12s" repeatCount="indefinite"/><animate attributeName="y2" values="198;200;203;206;205;198;185;169;154;146;147;157;172;185;193;197;198" dur="12s" repeatCount="indefinite"/></line>
+      <line stroke="#EDE9FE" stroke-width="1.2" stroke-opacity="0.72" stroke-linecap="round"><animate attributeName="x1" values="843;856;870;885;898;910;916;915;906;890;870;850;834;826;827;833;843" dur="12s" repeatCount="indefinite"/><animate attributeName="y1" values="198;200;203;206;205;198;185;169;154;146;147;157;172;185;193;197;198" dur="12s" repeatCount="indefinite"/><animate attributeName="x2" values="845;857;870;883;895;903;907;906;898;886;870;854;840;832;831;836;845" dur="12s" repeatCount="indefinite"/><animate attributeName="y2" values="149;152;156;160;160;157;149;138;126;118;114;116;123;132;140;145;149" dur="12s" repeatCount="indefinite"/></line>
+      <line stroke="#EDE9FE" stroke-width="1.2" stroke-opacity="0.72" stroke-linecap="round"><animate attributeName="x1" values="838;831;831;836;845;857;870;883;895;903;907;906;900;887;870;852;838" dur="12s" repeatCount="indefinite"/><animate attributeName="y1" values="125;132;140;149;160;170;176;177;172;162;149;135;123;117;116;120;125" dur="12s" repeatCount="indefinite"/><animate attributeName="x2" values="902;888;870;853;840;834;833;837;845;857;870;883;895;904;909;909;902" dur="12s" repeatCount="indefinite"/><animate attributeName="y2" values="125;120;116;117;123;135;149;162;172;177;176;170;160;149;140;132;125" dur="12s" repeatCount="indefinite"/></line>
+      <line stroke="#EDE9FE" stroke-width="1.2" stroke-opacity="0.72" stroke-linecap="round"><animate attributeName="x1" values="902;888;870;853;840;834;833;837;845;857;870;883;895;904;909;909;902" dur="12s" repeatCount="indefinite"/><animate attributeName="y1" values="125;120;116;117;123;135;149;162;172;177;176;170;160;149;140;132;125" dur="12s" repeatCount="indefinite"/><animate attributeName="x2" values="905;890;870;850;834;825;824;829;840;854;870;885;898;908;913;913;905" dur="12s" repeatCount="indefinite"/><animate attributeName="y2" values="188;184;179;173;172;176;185;197;207;213;215;211;205;198;193;190;188" dur="12s" repeatCount="indefinite"/></line>
+      <line stroke="#EDE9FE" stroke-width="1.2" stroke-opacity="0.72" stroke-linecap="round"><animate attributeName="x1" values="905;890;870;850;834;825;824;829;840;854;870;885;898;908;913;913;905" dur="12s" repeatCount="indefinite"/><animate attributeName="y1" values="188;184;179;173;172;176;185;197;207;213;215;211;205;198;193;190;188" dur="12s" repeatCount="indefinite"/><animate attributeName="x2" values="835;827;827;832;842;855;870;886;900;911;916;915;906;890;870;850;835" dur="12s" repeatCount="indefinite"/><animate attributeName="y2" values="188;190;193;198;205;211;215;213;207;197;185;176;172;173;179;184;188" dur="12s" repeatCount="indefinite"/></line>
+      <line stroke="#EDE9FE" stroke-width="1.2" stroke-opacity="0.72" stroke-linecap="round"><animate attributeName="x1" values="835;827;827;832;842;855;870;886;900;911;916;915;906;890;870;850;835" dur="12s" repeatCount="indefinite"/><animate attributeName="y1" values="188;190;193;198;205;211;215;213;207;197;185;176;172;173;179;184;188" dur="12s" repeatCount="indefinite"/><animate attributeName="x2" values="838;831;831;836;845;857;870;883;895;903;907;906;900;887;870;852;838" dur="12s" repeatCount="indefinite"/><animate attributeName="y2" values="125;132;140;149;160;170;176;177;172;162;149;135;123;117;116;120;125" dur="12s" repeatCount="indefinite"/></line>
+      <line stroke="#EDE9FE" stroke-width="1.2" stroke-opacity="0.72" stroke-linecap="round"><animate attributeName="x1" values="845;857;870;883;895;903;907;906;898;886;870;854;840;832;831;836;845" dur="12s" repeatCount="indefinite"/><animate attributeName="y1" values="149;152;156;160;160;157;149;138;126;118;114;116;123;132;140;145;149" dur="12s" repeatCount="indefinite"/><animate attributeName="x2" values="838;831;831;836;845;857;870;883;895;903;907;906;900;887;870;852;838" dur="12s" repeatCount="indefinite"/><animate attributeName="y2" values="125;132;140;149;160;170;176;177;172;162;149;135;123;117;116;120;125" dur="12s" repeatCount="indefinite"/></line>
+      <line stroke="#EDE9FE" stroke-width="1.2" stroke-opacity="0.72" stroke-linecap="round"><animate attributeName="x1" values="895;904;909;908;900;886;870;854;842;834;833;837;845;857;870;883;895" dur="12s" repeatCount="indefinite"/><animate attributeName="y1" values="149;145;140;132;123;116;114;118;126;138;149;157;160;160;156;152;149" dur="12s" repeatCount="indefinite"/><animate attributeName="x2" values="902;888;870;853;840;834;833;837;845;857;870;883;895;904;909;909;902" dur="12s" repeatCount="indefinite"/><animate attributeName="y2" values="125;120;116;117;123;135;149;162;172;177;176;170;160;149;140;132;125" dur="12s" repeatCount="indefinite"/></line>
+      <line stroke="#EDE9FE" stroke-width="1.2" stroke-opacity="0.72" stroke-linecap="round"><animate attributeName="x1" values="897;907;913;914;906;890;870;850;834;825;824;830;842;855;870;884;897" dur="12s" repeatCount="indefinite"/><animate attributeName="y1" values="198;197;193;185;172;157;147;146;154;169;185;198;205;206;203;200;198" dur="12s" repeatCount="indefinite"/><animate attributeName="x2" values="905;890;870;850;834;825;824;829;840;854;870;885;898;908;913;913;905" dur="12s" repeatCount="indefinite"/><animate attributeName="y2" values="188;184;179;173;172;176;185;197;207;213;215;211;205;198;193;190;188" dur="12s" repeatCount="indefinite"/></line>
+      <line stroke="#EDE9FE" stroke-width="1.2" stroke-opacity="0.72" stroke-linecap="round"><animate attributeName="x1" values="843;856;870;885;898;910;916;915;906;890;870;850;834;826;827;833;843" dur="12s" repeatCount="indefinite"/><animate attributeName="y1" values="198;200;203;206;205;198;185;169;154;146;147;157;172;185;193;197;198" dur="12s" repeatCount="indefinite"/><animate attributeName="x2" values="835;827;827;832;842;855;870;886;900;911;916;915;906;890;870;850;835" dur="12s" repeatCount="indefinite"/><animate attributeName="y2" values="188;190;193;198;205;211;215;213;207;197;185;176;172;173;179;184;188" dur="12s" repeatCount="indefinite"/></line>
+      <text x="870" y="246" text-anchor="middle" class="mono" font-size="10.5" fill="#B4A9D6" letter-spacing="1.6">SYS // SHIPPING</text>
     </g>
 
-    <rect x="24.75" y="20.75" width="934.5" height="264.5" rx="17.5" fill="none" stroke="url(#tBorder)" stroke-width="1.5"/>
+    <rect x="24.75" y="20.75" width="934.5" height="264.5" rx="13.5" fill="none" stroke="url(#tBorder)" stroke-width="1.35"/>
   </g>
 </svg>

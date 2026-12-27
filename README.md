@@ -1,23 +1,23 @@
 <div align="center">
 
-<!-- Custom Animated 3D Cyber Hero Banner -->
+<!-- Custom Animated 3D Amethyst System Hero Banner -->
 <img src="./assets/hero-3d.svg" width="100%" alt="JOE — Frontend Developer, CS & Math Student, AI & 3D Builder" />
 
 <br/>
 
 <!-- Dynamic Typing Tagline -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=900&color=00F0FF&center=true&vCenter=true&width=720&height=42&lines=Frontend+Developer+%C2%B7+React+%26+Three.js;CS+%26+Mathematics+Student;DSA+%26+Problem+Solving+Enthusiast;SIH+Federated+Learning+%E2%80%94+2nd+Place;Building+the+Future+with+Code+%26+Design" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=C4B5FD&center=true&vCenter=true&width=720&height=42&lines=Frontend+Developer+%C2%B7+React+%26+Three.js;CS+%26+Mathematics+Student;DSA+%26+Problem+Solving+Enthusiast;SIH+Federated+Learning+%E2%80%94+2nd+Place;Learn.+Build.+Innovate.+Repeat." alt="Typing animation" />
 
 <br/>
 
 <!-- Quick Action Badges -->
 <a href="https://jothiram-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=040714" alt="Live Portfolio" />
+  <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-C4B5FD?style=for-the-badge&logo=vercel&logoColor=130D28" alt="Live Portfolio" />
 </a>
 <a href="https://github.com/jothiramcodes-png?tab=repositories">
-  <img src="https://img.shields.io/badge/REPOSITORIES-7B2FF7?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  <img src="https://img.shields.io/badge/REPOSITORIES-231942?style=for-the-badge&logo=github&logoColor=EDE9FE" alt="Repositories" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=jothiramcodes-png&style=for-the-badge&color=0f172a&labelColor=EC4899&label=PROFILE+VIEWS" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=jothiramcodes-png&style=for-the-badge&color=1A1233&labelColor=7C3AED&label=PROFILE+VIEWS" alt="Profile Views" />
 
 </div>
 
@@ -29,8 +29,8 @@
 
 ## &#x25C8; About Me
 
-<!-- Floating 3D Holographic Code Terminal -->
-<img src="./assets/terminal-3d.svg" width="96%" alt="Joe Developer Profile Terminal" />
+<!-- Floating 3D Amethyst System Profile Window -->
+<img src="./assets/terminal-3d.svg" width="96%" alt="Joe Developer Profile Window" />
 
 </div>
 
@@ -104,11 +104,22 @@
 <br/>
 
 **More Live Builds &amp; Experiments:**&nbsp;
-<a href="https://campusiq-launch.vercel.app"><img src="https://img.shields.io/badge/CampusIQ-00D9FF?style=flat-square&logo=vercel&logoColor=040714" alt="CampusIQ"/></a>
-<a href="https://ai-auto-block.vercel.app"><img src="https://img.shields.io/badge/AI--AutoBlock-8B5CF6?style=flat-square&logo=python&logoColor=white" alt="AI-AutoBlock"/></a>
-<a href="https://github.com/jothiramcodes-png/Ai_diary"><img src="https://img.shields.io/badge/AI_Diary-10B981?style=flat-square&logo=typescript&logoColor=white" alt="AI Diary"/></a>
-<a href="https://github.com/jothiramcodes-png/ambulance_tracking_system"><img src="https://img.shields.io/badge/Ambulance_Tracker-EC4899?style=flat-square&logo=github&logoColor=white" alt="Ambulance Tracking System"/></a>
-<a href="https://github.com/jothiramcodes-png/ner_project"><img src="https://img.shields.io/badge/NER_Project-F59E0B?style=flat-square&logo=python&logoColor=040714" alt="NER Project"/></a>
+<a href="https://campusiq-launch.vercel.app"><img src="https://img.shields.io/badge/CampusIQ-C4B5FD?style=flat-square&logo=vercel&logoColor=130D28" alt="CampusIQ"/></a>
+<a href="https://ai-auto-block.vercel.app"><img src="https://img.shields.io/badge/AI--AutoBlock-7C3AED?style=flat-square&logo=python&logoColor=EDE9FE" alt="AI-AutoBlock"/></a>
+<a href="https://github.com/jothiramcodes-png/Ai_diary"><img src="https://img.shields.io/badge/AI_Diary-231942?style=flat-square&logo=typescript&logoColor=C4B5FD" alt="AI Diary"/></a>
+<a href="https://github.com/jothiramcodes-png/ambulance_tracking_system"><img src="https://img.shields.io/badge/Ambulance_Tracker-6E57B5?style=flat-square&logo=github&logoColor=F5F3FF" alt="Ambulance Tracking System"/></a>
+<a href="https://github.com/jothiramcodes-png/ner_project"><img src="https://img.shields.io/badge/NER_Project-A78BFA?style=flat-square&logo=python&logoColor=130D28" alt="NER Project"/></a>
+
+</div>
+
+<br/>
+
+<img src="./assets/divider-3d.svg" width="100%" alt="" />
+
+<div align="center">
+
+<!-- Amethyst System Panel: Active Developer Goals -->
+<img src="./assets/missions-3d.svg" width="96%" alt="Current Developer Missions and Progress" />
 
 </div>
 
@@ -157,16 +168,16 @@
 
 ## &#x25C8; GitHub Analytics
 
-<img src="https://github-readme-stats.vercel.app/api?username=jothiramcodes-png&show_icons=true&theme=tokyonight&bg_color=070B1E&hide_border=true&title_color=00F0FF&icon_color=A855F7&text_color=E2E8F0&rank_icon=github" width="49%" alt="GitHub Stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jothiramcodes-png&theme=tokyonight&background=070B1E&hide_border=true&ring=00F0FF&fire=EC4899&currStreakLabel=00F0FF" width="49%" alt="GitHub Streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=jothiramcodes-png&show_icons=true&bg_color=130D28&border_color=6E57B5&title_color=EDE9FE&icon_color=C4B5FD&text_color=B4A9D6&rank_icon=github" width="49%" alt="GitHub Stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jothiramcodes-png&background=130D28&border=6E57B5&ring=C4B5FD&fire=D8B4FE&currStreakLabel=EDE9FE&sideLabels=B4A9D6&currStreakNum=F5F3FF&sideNums=F5F3FF&dates=7E73A6" width="49%" alt="GitHub Streak" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jothiramcodes-png&layout=compact&theme=tokyonight&bg_color=070B1E&hide_border=true&title_color=00F0FF&text_color=E2E8F0" width="52%" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jothiramcodes-png&layout=compact&bg_color=130D28&border_color=6E57B5&title_color=EDE9FE&text_color=B4A9D6" width="52%" alt="Top Languages" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jothiramcodes-png&theme=react-dark&bg_color=070B1E&color=00F0FF&line=8B5CF6&point=EC4899&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=jothiramcodes-png&bg_color=130D28&color=EDE9FE&line=A78BFA&point=EDE9FE&area=true&area_color=7C3AED&hide_border=false&custom_title=Contribution%20Activity" width="100%" alt="Activity Graph" />
 
 </div>
 
@@ -179,15 +190,15 @@
 ## &#x25C8; Connect &amp; Explore
 
 <a href="https://jothiram-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/3D_PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=040714" alt="3D Portfolio" />
+  <img src="https://img.shields.io/badge/3D_PORTFOLIO-C4B5FD?style=for-the-badge&logo=vercel&logoColor=130D28" alt="3D Portfolio" />
 </a>
 <a href="https://github.com/jothiramcodes-png">
-  <img src="https://img.shields.io/badge/GITHUB-111738?style=for-the-badge&logo=github&logoColor=00F0FF" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GITHUB-231942?style=for-the-badge&logo=github&logoColor=EDE9FE" alt="GitHub" />
 </a>
 
 <br/><br/>
 
-<!-- Custom Animated 3D Wave Footer -->
+<!-- Custom Animated 3D Amethyst Wave Footer -->
 <img src="./assets/footer-3d.svg" width="100%" alt="Keep Coding. Keep Growing." />
 
 </div>

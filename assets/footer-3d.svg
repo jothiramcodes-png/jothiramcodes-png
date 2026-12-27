@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150">
   <defs>
     <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#040714"/>
-      <stop offset="50%" stop-color="#0B112B"/>
-      <stop offset="100%" stop-color="#0D0620"/>
+      <stop offset="0%" stop-color="#0B0718"/>
+      <stop offset="50%" stop-color="#130D28"/>
+      <stop offset="100%" stop-color="#1E143B"/>
     </linearGradient>
     <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.35"/>
-      <stop offset="50%" stop-color="#7B2FF7" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.35"/>
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#D8B4FE" stop-opacity="0.3"/>
     </linearGradient>
     <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7B2FF7" stop-opacity="0.22"/>
-      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#7B2FF7" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#EDE9FE" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.16"/>
     </linearGradient>
     <linearGradient id="fBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.65"/>
-      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.65"/>
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.62"/>
+      <stop offset="50%" stop-color="#6E57B5" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#D8B4FE" stop-opacity="0.62"/>
     </linearGradient>
     <clipPath id="fClip">
-      <rect x="0" y="0" width="1200" height="150" rx="20"/>
+      <rect x="0" y="0" width="1200" height="150" rx="18"/>
     </clipPath>
     <style>
-      .sans { font-family: 'Segoe UI', 'SF Pro Display', -apple-system, sans-serif; }
+      .serif { font-family: 'Georgia', 'Times New Roman', serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
     </style>
   </defs>
@@ -33,21 +33,21 @@
     <rect width="1200" height="150" fill="url(#fBg)"/>
 
     <path fill="url(#fWave2)">
-      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      <animate attributeName="d" dur="9.5s" repeatCount="indefinite"
         values="M0,96 Q200,58 400,92 T800,88 T1200,96 L1200,150 L0,150 Z;
                 M0,84 Q200,114 400,78 T800,104 T1200,84 L1200,150 L0,150 Z;
                 M0,96 Q200,58 400,92 T800,88 T1200,96 L1200,150 L0,150 Z"/>
     </path>
     <path fill="url(#fWave1)">
-      <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
         values="M0,108 Q180,128 360,96 T760,110 T1200,102 L1200,150 L0,150 Z;
                 M0,100 Q180,76 360,112 T760,90 T1200,108 L1200,150 L0,150 Z;
                 M0,108 Q180,128 360,96 T760,110 T1200,102 L1200,150 L0,150 Z"/>
     </path>
 
-    <text x="600" y="54" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#F8FAFC" letter-spacing="4">KEEP CODING · KEEP GROWING</text>
-    <text x="600" y="80" text-anchor="middle" class="mono" font-size="12" fill="#00F0FF" letter-spacing="2">CRAFTED BY JOTHIRAM (JOE) · DREAM BIG · BUILD BOLD</text>
+    <text x="600" y="56" text-anchor="middle" class="serif" font-size="24" font-weight="700" fill="#EDE9FE" letter-spacing="4.5">KEEP CODING · KEEP GROWING</text>
+    <text x="600" y="82" text-anchor="middle" class="mono" font-size="11.5" fill="#C4B5FD" letter-spacing="2.2">CRAFTED BY JOTHIRAM (JOE) · LEARN · BUILD · INNOVATE</text>
 
-    <rect x="0.75" y="0.75" width="1198.5" height="148.5" rx="19.5" fill="none" stroke="url(#fBorder)" stroke-width="1.4"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="148.5" rx="17.5" fill="none" stroke="url(#fBorder)" stroke-width="1.3"/>
   </g>
 </svg>
