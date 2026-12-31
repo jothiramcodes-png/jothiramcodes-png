@@ -168,16 +168,15 @@
 
 ## &#x25C8; GitHub Analytics
 
-<img src="https://github-readme-stats.vercel.app/api?username=jothiramcodes-png&show_icons=true&bg_color=130D28&border_color=6E57B5&title_color=EDE9FE&icon_color=C4B5FD&text_color=B4A9D6&rank_icon=github" width="49%" alt="GitHub Stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jothiramcodes-png&background=130D28&border=6E57B5&ring=C4B5FD&fire=D8B4FE&currStreakLabel=EDE9FE&sideLabels=B4A9D6&currStreakNum=F5F3FF&sideNums=F5F3FF&dates=7E73A6" width="49%" alt="GitHub Streak" />
+<img src="./profile-stats/stats.svg" width="49%" alt="GitHub Stats" />&nbsp;<img src="https://github-readme-streak-stats.herokuapp.com/?user=jothiramcodes-png&background=130D28&border=6E57B5&ring=C4B5FD&fire=D8B4FE&currStreakLabel=EDE9FE&sideLabels=B4A9D6&currStreakNum=F5F3FF&sideNums=F5F3FF&dates=7E73A6&border_radius=10" width="49%" alt="GitHub Streak" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jothiramcodes-png&layout=compact&bg_color=130D28&border_color=6E57B5&title_color=EDE9FE&text_color=B4A9D6" width="52%" alt="Top Languages" />
+<img src="./profile-stats/top-langs.svg" width="52%" alt="Top Languages" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jothiramcodes-png&bg_color=130D28&color=EDE9FE&line=A78BFA&point=EDE9FE&area=true&area_color=7C3AED&hide_border=false&custom_title=Contribution%20Activity" width="100%" alt="Activity Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=jothiramcodes-png&bg_color=130D28&color=EDE9FE&line=A78BFA&point=EDE9FE&area=true&area_color=7C3AED&border_color=6E57B5&radius=12&hide_border=false&custom_title=Contribution%20Activity" width="100%" alt="Activity Graph" />
 
 </div>
 

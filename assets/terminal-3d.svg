@@ -83,14 +83,13 @@
       <!-- Inner double outline for system modal vibe -->
       <rect x="34" y="72" width="916" height="204" rx="8" fill="#1C1438" fill-opacity="0.45" stroke="#6E57B5" stroke-opacity="0.32" stroke-width="0.9"/>
 
-      <text x="54" y="102" class="mono"><tspan fill="#A78BFA">const</tspan> <tspan fill="#EDE9FE">joe</tspan> <tspan fill="#B4A9D6">=</tspan> <tspan fill="#F5F3FF">{</tspan></text>
-      <text x="76" y="127" class="mono"><tspan fill="#C4B5FD">name</tspan><tspan fill="#B4A9D6">:</tspan>      <tspan fill="#F5F3FF">"Jothiram (Joe)"</tspan><tspan fill="#B4A9D6">,</tspan></text>
-      <text x="76" y="152" class="mono"><tspan fill="#C4B5FD">role</tspan><tspan fill="#B4A9D6">:</tspan>      <tspan fill="#F5F3FF">"Frontend Developer &amp; B.E. CS/Math Student"</tspan><tspan fill="#B4A9D6">,</tspan></text>
-      <text x="76" y="177" class="mono"><tspan fill="#C4B5FD">focus</tspan><tspan fill="#B4A9D6">:</tspan>     <tspan fill="#B4A9D6">[</tspan><tspan fill="#D8B4FE">"Full-Stack"</tspan><tspan fill="#B4A9D6">, </tspan><tspan fill="#D8B4FE">"DSA"</tspan><tspan fill="#B4A9D6">, </tspan><tspan fill="#D8B4FE">"Applied AI"</tspan><tspan fill="#B4A9D6">, </tspan><tspan fill="#D8B4FE">"3D UI"</tspan><tspan fill="#B4A9D6">]</tspan><tspan fill="#B4A9D6">,</tspan></text>
-      <text x="76" y="202" class="mono"><tspan fill="#C4B5FD">highlight</tspan><tspan fill="#B4A9D6">:</tspan> <tspan fill="#EDE9FE">"SIH FL — 2nd Place (Team Powerhouse)"</tspan><tspan fill="#B4A9D6">,</tspan></text>
-      <text x="76" y="227" class="mono"><tspan fill="#C4B5FD">motto</tspan><tspan fill="#B4A9D6">:</tspan>     <tspan fill="#A78BFA">"Learn. Build. Innovate. Repeat."</tspan></text>
-      <text x="54" y="252" class="mono"><tspan fill="#F5F3FF">};</tspan>  <tspan fill="#7E73A6">&gt; joe.build("the_future");</tspan></text>
-      <rect class="cursor" x="312" y="238" width="8.5" height="17" rx="1.5" fill="#EDE9FE"/>
+      <text x="54" y="115" class="mono"><tspan fill="#A78BFA">const</tspan> <tspan fill="#EDE9FE">joe</tspan> <tspan fill="#B4A9D6">=</tspan> <tspan fill="#F5F3FF">{</tspan></text>
+      <text x="76" y="140" class="mono"><tspan fill="#C4B5FD">name</tspan><tspan fill="#B4A9D6">:</tspan>      <tspan fill="#F5F3FF">"Jothiram (Joe)"</tspan><tspan fill="#B4A9D6">,</tspan></text>
+      <text x="76" y="165" class="mono"><tspan fill="#C4B5FD">role</tspan><tspan fill="#B4A9D6">:</tspan>      <tspan fill="#F5F3FF">"Frontend Developer &amp; B.E. CS/Math Student"</tspan><tspan fill="#B4A9D6">,</tspan></text>
+      <text x="76" y="190" class="mono"><tspan fill="#C4B5FD">focus</tspan><tspan fill="#B4A9D6">:</tspan>     <tspan fill="#B4A9D6">[</tspan><tspan fill="#D8B4FE">"Full-Stack"</tspan><tspan fill="#B4A9D6">, </tspan><tspan fill="#D8B4FE">"DSA"</tspan><tspan fill="#B4A9D6">, </tspan><tspan fill="#D8B4FE">"Applied AI"</tspan><tspan fill="#B4A9D6">, </tspan><tspan fill="#D8B4FE">"3D UI"</tspan><tspan fill="#B4A9D6">]</tspan><tspan fill="#B4A9D6">,</tspan></text>
+      <text x="76" y="215" class="mono"><tspan fill="#C4B5FD">motto</tspan><tspan fill="#B4A9D6">:</tspan>     <tspan fill="#A78BFA">"Learn. Build. Innovate. Repeat."</tspan></text>
+      <text x="54" y="240" class="mono"><tspan fill="#F5F3FF">};</tspan>  <tspan fill="#7E73A6">&gt; joe.build("the_future");</tspan></text>
+      <rect class="cursor" x="312" y="226" width="8.5" height="17" rx="1.5" fill="#EDE9FE"/>
 
       <line x1="772" y1="84" x2="772" y2="264" stroke="#6E57B5" stroke-opacity="0.32" stroke-dasharray="4 6"/>
       <ellipse cx="870" cy="165" rx="60" ry="18" fill="none" stroke="#C4B5FD" stroke-opacity="0.4" stroke-width="1" transform="rotate(-22 870 165)"/>

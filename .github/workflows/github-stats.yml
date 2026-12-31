@@ -1,0 +1,50 @@
+name: GitHub Stats Cards
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/github-stats.yml"
+  schedule:
+    # Runs daily at 18:15 UTC (23:45 IST), offset from profile-3d.yml
+    - cron: "15 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: Generate GitHub Stats & Top Languages SVGs
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=130D28&border_color=6E57B5&title_color=EDE9FE&icon_color=C4B5FD&text_color=B4A9D6&rank_icon=github&card_width=495&border_radius=10
+          path: profile-stats/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&bg_color=130D28&border_color=6E57B5&title_color=EDE9FE&text_color=B4A9D6&card_width=495&border_radius=10
+          path: profile-stats/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Commit & Push Updated Stats Cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-stats/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update GitHub stats cards"
+            git push
+          fi
