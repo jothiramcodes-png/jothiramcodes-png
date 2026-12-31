@@ -150,6 +150,23 @@
 
 <div align="center">
 
+## &#x25C8; Contribution Snake
+
+<!-- Auto-generated daily via .github/workflows/snake.yml -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jothiramcodes-png/jothiramcodes-png/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jothiramcodes-png/jothiramcodes-png/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/jothiramcodes-png/jothiramcodes-png/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+<br/>
+
+<img src="./assets/divider-3d.svg" width="100%" alt="" />
+
+<div align="center">
+
 ## &#x25C8; Coding Journey
 
 | Phase | Milestone | Focus |
