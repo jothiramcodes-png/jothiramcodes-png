@@ -72,43 +72,47 @@
 
 <div align="center">
 
-## &#x25C8; Featured Projects
+## &#x25C8; Featured &amp; Completed Projects
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/jothiramcodes-png/Fixmycollege">
-        <img src="./assets/project-fixmycollege.svg" width="100%" alt="FixMyCollege — Smart campus issue reporting platform" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/jothiramcodes-png/gate_pre">
-        <img src="./assets/project-gate.svg" width="100%" alt="GATE CSE Assistant — Exam practice hub" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/jothiramcodes-png/federated_hospital">
-        <img src="./assets/project-fl.svg" width="100%" alt="Federated Hospital FL — SIH 2nd Place" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://jothiram-portfolio.vercel.app/">
-        <img src="./assets/project-portfolio.svg" width="100%" alt="3D Developer Portfolio — React and Three.js" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://fixmycollege.vercel.app">
+    <img src="./assets/project-fixmycollege.svg" width="49%" alt="FixMyCollege — Smart campus issue reporting platform" />
+  </a>&nbsp;<a href="https://campusiq-launch.vercel.app">
+    <img src="./assets/project-campusiq.svg" width="49%" alt="CampusIQ — Smart campus hub and student tools" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/jothiramcodes-png/gate_pre">
+    <img src="./assets/project-gate.svg" width="49%" alt="GATE CSE Assistant — Exam practice hub" />
+  </a>&nbsp;<a href="https://github.com/jothiramcodes-png/federated_hospital">
+    <img src="./assets/project-fl.svg" width="49%" alt="Federated Hospital FL — Privacy-preserving healthcare AI" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://jothiram-portfolio.vercel.app/">
+    <img src="./assets/project-portfolio.svg" width="49%" alt="3D Developer Portfolio — React and Three.js" />
+  </a>&nbsp;<a href="https://ai-auto-block.vercel.app">
+    <img src="./assets/project-ai-autoblock.svg" width="49%" alt="AI-AutoBlock — Automated AI content detection and blocking tool" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/jothiramcodes-png/Ai_diary">
+    <img src="./assets/project-ai-diary.svg" width="49%" alt="AI Diary — AI-assisted personal journaling app" />
+  </a>&nbsp;<a href="https://github.com/jothiramcodes-png/ambulance_tracking_system">
+    <img src="./assets/project-ambulance.svg" width="49%" alt="Ambulance Tracker — Real-time emergency routing and tracking" />
+  </a>
+</p>
 
 <br/>
 
-**More Live Builds &amp; Experiments:**&nbsp;
-<a href="https://campusiq-launch.vercel.app"><img src="https://img.shields.io/badge/CampusIQ-C4B5FD?style=flat-square&logo=vercel&logoColor=130D28" alt="CampusIQ"/></a>
-<a href="https://ai-auto-block.vercel.app"><img src="https://img.shields.io/badge/AI--AutoBlock-7C3AED?style=flat-square&logo=python&logoColor=EDE9FE" alt="AI-AutoBlock"/></a>
-<a href="https://github.com/jothiramcodes-png/Ai_diary"><img src="https://img.shields.io/badge/AI_Diary-231942?style=flat-square&logo=typescript&logoColor=C4B5FD" alt="AI Diary"/></a>
-<a href="https://github.com/jothiramcodes-png/ambulance_tracking_system"><img src="https://img.shields.io/badge/Ambulance_Tracker-6E57B5?style=flat-square&logo=github&logoColor=F5F3FF" alt="Ambulance Tracking System"/></a>
-<a href="https://github.com/jothiramcodes-png/ner_project"><img src="https://img.shields.io/badge/NER_Project-A78BFA?style=flat-square&logo=python&logoColor=130D28" alt="NER Project"/></a>
+**More Completed Builds &amp; Experiments:**&nbsp;
+<a href="https://github.com/jothiramcodes-png/ner_project"><img src="https://img.shields.io/badge/NER_Project-10B981?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="NER Project"/></a>
+<a href="https://github.com/jothiramcodes-png/study_quizze_management"><img src="https://img.shields.io/badge/Study_Quiz_App-F59E0B?style=for-the-badge&logo=javascript&logoColor=111827" alt="Study Quiz Management"/></a>
+<a href="https://campusiq-gray.vercel.app"><img src="https://img.shields.io/badge/CampusIQ_App-06B6D4?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="CampusIQ App"/></a>
+<a href="https://github.com/jothiramcodes-png?tab=repositories"><img src="https://img.shields.io/badge/All_Repos-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="All Repositories"/></a>
 
 </div>
 

@@ -1,76 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 192" width="560" height="192">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 196" width="560" height="196">
   <defs>
-    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1A1233"/>
-      <stop offset="100%" stop-color="#100B22"/>
+    <linearGradient id="fmcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B1D8F"/>
+      <stop offset="52%" stop-color="#1E1348"/>
+      <stop offset="100%" stop-color="#0F172A"/>
     </linearGradient>
-    <linearGradient id="pBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.88"/>
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.48"/>
+    <linearGradient id="fmcBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E879F9" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.8"/>
     </linearGradient>
-    <radialGradient id="pGlow" cx="90%" cy="18%" r="50%">
-      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0"/>
+    <radialGradient id="fmcGlow1" cx="88%" cy="16%" r="55%">
+      <stop offset="0%" stop-color="#D946EF" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#D946EF" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="pSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+    <radialGradient id="fmcGlow2" cx="12%" cy="92%" r="48%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fmcSheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#EDE9FE" stop-opacity="0.11"/>
+      <stop offset="50%" stop-color="#F5D0FE" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="pClip">
-      <rect x="6" y="6" width="540" height="172" rx="14"/>
+    <clipPath id="fmcClip">
+      <rect x="6" y="6" width="540" height="176" rx="16"/>
     </clipPath>
     <style>
-      .sans { font-family: 'Segoe UI', 'SF Pro Display', -apple-system, sans-serif; }
-      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
-      .serif { font-family: 'Georgia', 'Times New Roman', serif; }
-      @keyframes pSweep {
-        0% { transform: translateX(-180px) skewX(-22deg); }
-        100% { transform: translateX(680px) skewX(-22deg); }
-      }
-      @keyframes iconFloat {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-4px); }
-      }
-      .p-sheen { animation: pSweep 7.2s ease-in-out infinite; }
-      .i-float { animation: iconFloat 4.6s ease-in-out infinite; }
+      .fmc-sans { font-family: 'Segoe UI', 'SF Pro Display', -apple-system, sans-serif; }
+      .fmc-mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      @keyframes fmcSweep { 0% { transform: translateX(-180px) skewX(-22deg); } 100% { transform: translateX(680px) skewX(-22deg); } }
+      @keyframes fmcFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      .fmc-sheen { animation: fmcSweep 7.2s ease-in-out infinite; }
+      .fmc-icon { animation: fmcFloat 4.6s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect x="14" y="14" width="540" height="172" rx="14" fill="#0B0718" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="13" y="13" width="540" height="176" rx="16" fill="#0B0620" fill-opacity="0.55" stroke="#A855F7" stroke-opacity="0.35" stroke-width="1"/>
 
-  <g clip-path="url(#pClip)">
-    <rect x="6" y="6" width="540" height="172" rx="14" fill="url(#pBg)"/>
-    <rect x="6" y="6" width="540" height="172" rx="14" fill="url(#pGlow)"/>
-    <rect class="p-sheen" x="6" y="6" width="120" height="172" fill="url(#pSheen)"/>
+  <g clip-path="url(#fmcClip)">
+    <rect x="6" y="6" width="540" height="176" rx="16" fill="url(#fmcBg)"/>
+    <rect x="6" y="6" width="540" height="176" rx="16" fill="url(#fmcGlow1)"/>
+    <rect x="6" y="6" width="540" height="176" rx="16" fill="url(#fmcGlow2)"/>
+    <rect class="fmc-sheen" x="6" y="6" width="120" height="176" fill="url(#fmcSheen)"/>
 
-    <!-- Corner accent diamond -->
-    <polygon points="30,22 35,27 30,32 25,27" fill="#C4B5FD">
-      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.4s" repeatCount="indefinite"/>
+    <!-- Subtle geometric grid accents -->
+    <circle cx="486" cy="74" r="56" fill="none" stroke="#E879F9" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="486" cy="74" r="38" fill="#A855F7" fill-opacity="0.12"/>
+
+    <polygon points="30,24 35,29 30,34 25,29" fill="#E879F9">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.2s" repeatCount="indefinite"/>
     </polygon>
-    <text x="44" y="31" class="mono" font-size="10.5" font-weight="700" fill="#C4B5FD" letter-spacing="1.6">FULL-STACK PLATFORM</text>
+    <text x="44" y="33" class="fmc-mono" font-size="10.5" font-weight="700" fill="#F0ABFC" letter-spacing="1.6">FULL-STACK PLATFORM</text>
 
-    <line x1="26" y1="42" x2="404" y2="42" stroke="#6E57B5" stroke-opacity="0.32" stroke-width="0.9"/>
+    <!-- Live Status Pill -->
+    <rect x="462" y="20" width="66" height="20" rx="10" fill="#10B981" fill-opacity="0.22" stroke="#34D399" stroke-opacity="0.7" stroke-width="0.9"/>
+    <circle cx="475" cy="30" r="3" fill="#34D399">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="484" y="33.5" class="fmc-mono" font-size="9.5" font-weight="700" fill="#D1FAE5" letter-spacing="1">LIVE</text>
 
-    <text x="26" y="79" class="serif" font-size="24" font-weight="700" fill="#F5F3FF" letter-spacing="0.4">FixMyCollege</text>
-    <text x="26" y="109" class="sans" font-size="13.8" font-weight="400" fill="#B4A9D6">Smart campus issue reporting, tracking &amp; resolution.</text>
+    <line x1="26" y1="46" x2="412" y2="46" stroke="#C084FC" stroke-opacity="0.32" stroke-width="0.9"/>
 
-    <rect x="26" y="142" width="63" height="24" rx="12" fill="#C4B5FD" fill-opacity="0.14" stroke="#C4B5FD" stroke-opacity="0.48" stroke-width="1"/><text x="57.5" y="158" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#EDE9FE">React</text>
-    <rect x="97" y="142" width="56" height="24" rx="12" fill="#C4B5FD" fill-opacity="0.14" stroke="#C4B5FD" stroke-opacity="0.48" stroke-width="1"/><text x="125.0" y="158" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#EDE9FE">PHP</text>
-    <rect x="161" y="142" width="63" height="24" rx="12" fill="#C4B5FD" fill-opacity="0.14" stroke="#C4B5FD" stroke-opacity="0.48" stroke-width="1"/><text x="192.5" y="158" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#EDE9FE">MySQL</text>
+    <text x="26" y="83" class="fmc-sans" font-size="25" font-weight="800" fill="#FFFFFF" letter-spacing="0.2">FixMyCollege</text>
+    <text x="26" y="111" class="fmc-sans" font-size="13.5" font-weight="400" fill="#E9D5FF">Smart campus issue reporting, tracking &amp; resolution.</text>
 
-    <g class="i-float">
-      <g transform="translate(476, 72)">
-      <polygon points="0,-28 28,-12 0,4 -28,-12" fill="#C4B5FD" fill-opacity="0.25" stroke="#EDE9FE" stroke-width="1.3"/>
-      <polygon points="-28,-12 0,4 0,34 -28,18" fill="#8B5CF6" fill-opacity="0.16" stroke="#C4B5FD" stroke-width="1.3"/>
-      <polygon points="28,-12 0,4 0,34 28,18" fill="#7C3AED" fill-opacity="0.28" stroke="#C4B5FD" stroke-width="1.3"/>
-      <line x1="-14" y1="6" x2="-14" y2="18" stroke="#EDE9FE" stroke-width="1.5"/>
-      <line x1="14" y1="6" x2="14" y2="18" stroke="#EDE9FE" stroke-width="1.5"/>
+    <!-- Tech Stack Pills -->
+    <rect x="26" y="142" width="66" height="25" rx="12.5" fill="#F0ABFC" fill-opacity="0.16" stroke="#E879F9" stroke-opacity="0.58" stroke-width="1"/>
+    <text x="59" y="158.5" text-anchor="middle" class="fmc-mono" font-size="11" font-weight="600" fill="#FDF4FF">React</text>
+    <rect x="100" y="142" width="84" height="25" rx="12.5" fill="#C084FC" fill-opacity="0.16" stroke="#A855F7" stroke-opacity="0.58" stroke-width="1"/>
+    <text x="142" y="158.5" text-anchor="middle" class="fmc-mono" font-size="11" font-weight="600" fill="#FAF5FF">JavaScript</text>
+    <rect x="192" y="142" width="66" height="25" rx="12.5" fill="#818CF8" fill-opacity="0.18" stroke="#818CF8" stroke-opacity="0.58" stroke-width="1"/>
+    <text x="225" y="158.5" text-anchor="middle" class="fmc-mono" font-size="11" font-weight="600" fill="#EEF2FF">MySQL</text>
+
+    <!-- Floating Isometric Building Icon -->
+    <g class="fmc-icon">
+      <g transform="translate(476, 86)">
+        <polygon points="0,-24 26,-10 0,4 -26,-10" fill="#E879F9" fill-opacity="0.32" stroke="#FAE8FF" stroke-width="1.4"/>
+        <polygon points="-26,-10 0,4 0,30 -26,16" fill="#A855F7" fill-opacity="0.28" stroke="#E9D5FF" stroke-width="1.3"/>
+        <polygon points="26,-10 0,4 0,30 26,16" fill="#6366F1" fill-opacity="0.36" stroke="#E9D5FF" stroke-width="1.3"/>
+        <line x1="-13" y1="6" x2="-13" y2="18" stroke="#FAE8FF" stroke-width="1.5"/>
+        <line x1="13" y1="6" x2="13" y2="18" stroke="#FAE8FF" stroke-width="1.5"/>
+      </g>
     </g>
-    </g>
 
-    <text x="520" y="158" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#EDE9FE">OPEN &#x2197;</text>
+    <text x="524" y="158.5" text-anchor="end" class="fmc-mono" font-size="11.5" font-weight="700" fill="#FAE8FF">OPEN &#x2197;</text>
   </g>
 
-  <rect x="6.75" y="6.75" width="538.5" height="170.5" rx="13.5" fill="none" stroke="url(#pBorder)" stroke-width="1.3"/>
+  <rect x="6.75" y="6.75" width="538.5" height="174.5" rx="15.5" fill="none" stroke="url(#fmcBorder)" stroke-width="1.5"/>
 </svg>

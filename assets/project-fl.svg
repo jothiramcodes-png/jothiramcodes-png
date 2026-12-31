@@ -1,81 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 192" width="560" height="192">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 196" width="560" height="196">
   <defs>
-    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1A1233"/>
-      <stop offset="100%" stop-color="#100B22"/>
+    <linearGradient id="flBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="52%" stop-color="#0A3A3A"/>
+      <stop offset="100%" stop-color="#061D22"/>
     </linearGradient>
-    <linearGradient id="pBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#EDE9FE" stop-opacity="0.88"/>
-      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.48"/>
+    <linearGradient id="flBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.82"/>
     </linearGradient>
-    <radialGradient id="pGlow" cx="90%" cy="18%" r="50%">
-      <stop offset="0%" stop-color="#EDE9FE" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#EDE9FE" stop-opacity="0"/>
+    <radialGradient id="flGlow1" cx="88%" cy="16%" r="55%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="pSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+    <radialGradient id="flGlow2" cx="12%" cy="92%" r="48%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flSheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#EDE9FE" stop-opacity="0.11"/>
+      <stop offset="50%" stop-color="#D1FAE5" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="pClip">
-      <rect x="6" y="6" width="540" height="172" rx="14"/>
+    <clipPath id="flClip">
+      <rect x="6" y="6" width="540" height="176" rx="16"/>
     </clipPath>
     <style>
-      .sans { font-family: 'Segoe UI', 'SF Pro Display', -apple-system, sans-serif; }
-      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
-      .serif { font-family: 'Georgia', 'Times New Roman', serif; }
-      @keyframes pSweep {
-        0% { transform: translateX(-180px) skewX(-22deg); }
-        100% { transform: translateX(680px) skewX(-22deg); }
-      }
-      @keyframes iconFloat {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-4px); }
-      }
-      .p-sheen { animation: pSweep 7.2s ease-in-out infinite; }
-      .i-float { animation: iconFloat 4.6s ease-in-out infinite; }
+      .fl-sans { font-family: 'Segoe UI', 'SF Pro Display', -apple-system, sans-serif; }
+      .fl-mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      @keyframes flSweep { 0% { transform: translateX(-180px) skewX(-22deg); } 100% { transform: translateX(680px) skewX(-22deg); } }
+      @keyframes flFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      .fl-sheen { animation: flSweep 7.4s ease-in-out infinite; }
+      .fl-icon { animation: flFloat 4.5s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect x="14" y="14" width="540" height="172" rx="14" fill="#0B0718" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="13" y="13" width="540" height="176" rx="16" fill="#031214" fill-opacity="0.55" stroke="#10B981" stroke-opacity="0.35" stroke-width="1"/>
 
-  <g clip-path="url(#pClip)">
-    <rect x="6" y="6" width="540" height="172" rx="14" fill="url(#pBg)"/>
-    <rect x="6" y="6" width="540" height="172" rx="14" fill="url(#pGlow)"/>
-    <rect class="p-sheen" x="6" y="6" width="120" height="172" fill="url(#pSheen)"/>
+  <g clip-path="url(#flClip)">
+    <rect x="6" y="6" width="540" height="176" rx="16" fill="url(#flBg)"/>
+    <rect x="6" y="6" width="540" height="176" rx="16" fill="url(#flGlow1)"/>
+    <rect x="6" y="6" width="540" height="176" rx="16" fill="url(#flGlow2)"/>
+    <rect class="fl-sheen" x="6" y="6" width="120" height="176" fill="url(#flSheen)"/>
 
-    <!-- Corner accent diamond -->
-    <polygon points="30,22 35,27 30,32 25,27" fill="#EDE9FE">
-      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.4s" repeatCount="indefinite"/>
+    <circle cx="482" cy="80" r="56" fill="none" stroke="#6EE7B7" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="482" cy="80" r="38" fill="#10B981" fill-opacity="0.14"/>
+
+    <polygon points="30,24 35,29 30,34 25,29" fill="#34D399">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.3s" repeatCount="indefinite"/>
     </polygon>
-    <text x="44" y="31" class="mono" font-size="10.5" font-weight="700" fill="#C4B5FD" letter-spacing="1.6">SIH 2ND PLACE · TEAM POWERHOUSE</text>
+    <text x="44" y="33" class="fl-mono" font-size="10.5" font-weight="700" fill="#6EE7B7" letter-spacing="1.6">HEALTHCARE · FEDERATED AI</text>
 
-    <line x1="26" y1="42" x2="404" y2="42" stroke="#6E57B5" stroke-opacity="0.32" stroke-width="0.9"/>
+    <!-- Completed Badge -->
+    <rect x="442" y="20" width="86" height="20" rx="10" fill="#34D399" fill-opacity="0.18" stroke="#6EE7B7" stroke-opacity="0.65" stroke-width="0.9"/>
+    <text x="485" y="33.5" text-anchor="middle" class="fl-mono" font-size="9.5" font-weight="700" fill="#ECFDF5" letter-spacing="0.8">COMPLETED</text>
 
-    <text x="26" y="79" class="serif" font-size="24" font-weight="700" fill="#F5F3FF" letter-spacing="0.4">Federated Hospital (FL)</text>
-    <text x="26" y="109" class="sans" font-size="13.8" font-weight="400" fill="#B4A9D6">Privacy-preserving federated learning for healthcare data.</text>
+    <line x1="26" y1="46" x2="412" y2="46" stroke="#34D399" stroke-opacity="0.32" stroke-width="0.9"/>
 
-    <rect x="26" y="142" width="71" height="24" rx="12" fill="#EDE9FE" fill-opacity="0.14" stroke="#EDE9FE" stroke-opacity="0.48" stroke-width="1"/><text x="61.6" y="158" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#EDE9FE">Python</text>
-    <rect x="105.19999999999999" y="142" width="120" height="24" rx="12" fill="#EDE9FE" fill-opacity="0.14" stroke="#EDE9FE" stroke-opacity="0.48" stroke-width="1"/><text x="165.4" y="158" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#EDE9FE">Federated AI</text>
-    <rect x="233.59999999999997" y="142" width="56" height="24" rx="12" fill="#EDE9FE" fill-opacity="0.14" stroke="#EDE9FE" stroke-opacity="0.48" stroke-width="1"/><text x="261.6" y="158" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#EDE9FE">ML</text>
+    <text x="26" y="83" class="fl-sans" font-size="25" font-weight="800" fill="#FFFFFF" letter-spacing="0.2">Federated Hospital (FL)</text>
+    <text x="26" y="111" class="fl-sans" font-size="13.5" font-weight="400" fill="#D1FAE5">Privacy-preserving federated learning for healthcare data.</text>
 
-    <g class="i-float">
-      <g transform="translate(476, 72)">
-      <line x1="0" y1="-26" x2="-26" y2="12" stroke="#C4B5FD" stroke-width="1.3" stroke-opacity="0.8"/>
-      <line x1="0" y1="-26" x2="26" y2="12" stroke="#EDE9FE" stroke-width="1.3" stroke-opacity="0.8"/>
-      <line x1="-26" y1="12" x2="26" y2="12" stroke="#C4B5FD" stroke-width="1.3" stroke-opacity="0.75"/>
-      <line x1="0" y1="-26" x2="0" y2="28" stroke="#A78BFA" stroke-width="1.15" stroke-dasharray="3 3"/>
-      <circle cx="0" cy="-26" r="7" fill="#231942" stroke="#EDE9FE" stroke-width="1.6"/>
-      <circle cx="-26" cy="12" r="6" fill="#231942" stroke="#C4B5FD" stroke-width="1.5"/>
-      <circle cx="26" cy="12" r="6" fill="#231942" stroke="#A78BFA" stroke-width="1.5"/>
-      <circle cx="0" cy="28" r="4.8" fill="#EDE9FE">
-        <animate attributeName="r" values="4.2;6.4;4.2" dur="2.6s" repeatCount="indefinite"/>
-      </circle>
+    <rect x="26" y="142" width="70" height="25" rx="12.5" fill="#34D399" fill-opacity="0.18" stroke="#34D399" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="61" y="158.5" text-anchor="middle" class="fl-mono" font-size="11" font-weight="600" fill="#ECFDF5">Python</text>
+    <rect x="104" y="142" width="114" height="25" rx="12.5" fill="#2DD4BF" fill-opacity="0.18" stroke="#2DD4BF" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="161" y="158.5" text-anchor="middle" class="fl-mono" font-size="11" font-weight="600" fill="#F0FDFA">Federated AI</text>
+    <rect x="226" y="142" width="52" height="25" rx="12.5" fill="#6EE7B7" fill-opacity="0.16" stroke="#6EE7B7" stroke-opacity="0.58" stroke-width="1"/>
+    <text x="252" y="158.5" text-anchor="middle" class="fl-mono" font-size="11" font-weight="600" fill="#ECFDF5">ML</text>
+
+    <!-- Floating Federated Network Nodes -->
+    <g class="fl-icon">
+      <g transform="translate(476, 84)">
+        <line x1="0" y1="-24" x2="-24" y2="12" stroke="#6EE7B7" stroke-width="1.4" stroke-opacity="0.85"/>
+        <line x1="0" y1="-24" x2="24" y2="12" stroke="#A7F3D0" stroke-width="1.4" stroke-opacity="0.85"/>
+        <line x1="-24" y1="12" x2="24" y2="12" stroke="#5EEAD4" stroke-width="1.4" stroke-opacity="0.8"/>
+        <line x1="0" y1="-24" x2="0" y2="26" stroke="#34D399" stroke-width="1.2" stroke-dasharray="3 3"/>
+        <circle cx="0" cy="-24" r="7" fill="#064E3B" stroke="#ECFDF5" stroke-width="1.6"/>
+        <circle cx="-24" cy="12" r="6" fill="#064E3B" stroke="#6EE7B7" stroke-width="1.5"/>
+        <circle cx="24" cy="12" r="6" fill="#064E3B" stroke="#5EEAD4" stroke-width="1.5"/>
+        <circle cx="0" cy="26" r="4.8" fill="#A7F3D0">
+          <animate attributeName="r" values="4.2;6.4;4.2" dur="2.6s" repeatCount="indefinite"/>
+        </circle>
+      </g>
     </g>
-    </g>
 
-    <text x="520" y="158" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#EDE9FE">OPEN &#x2197;</text>
+    <text x="524" y="158.5" text-anchor="end" class="fl-mono" font-size="11.5" font-weight="700" fill="#ECFDF5">OPEN &#x2197;</text>
   </g>
 
-  <rect x="6.75" y="6.75" width="538.5" height="170.5" rx="13.5" fill="none" stroke="url(#pBorder)" stroke-width="1.3"/>
+  <rect x="6.75" y="6.75" width="538.5" height="174.5" rx="15.5" fill="none" stroke="url(#flBorder)" stroke-width="1.5"/>
 </svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 196" width="560" height="196">
+  <defs>
+    <linearGradient id="ambBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="52%" stop-color="#450A1F"/>
+      <stop offset="100%" stop-color="#1A0710"/>
+    </linearGradient>
+    <linearGradient id="ambBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCA5A5" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#F87171" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0.82"/>
+    </linearGradient>
+    <radialGradient id="ambGlow1" cx="88%" cy="16%" r="55%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ambGlow2" cx="12%" cy="92%" r="48%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#DC2626" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ambSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FEE2E2" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ambClip">
+      <rect x="6" y="6" width="540" height="176" rx="16"/>
+    </clipPath>
+    <style>
+      .amb-sans { font-family: 'Segoe UI', 'SF Pro Display', -apple-system, sans-serif; }
+      .amb-mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      @keyframes ambSweep { 0% { transform: translateX(-180px) skewX(-22deg); } 100% { transform: translateX(680px) skewX(-22deg); } }
+      @keyframes ambFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      .amb-sheen { animation: ambSweep 7.9s ease-in-out infinite; }
+      .amb-icon { animation: ambFloat 4.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="13" y="13" width="540" height="176" rx="16" fill="#160508" fill-opacity="0.55" stroke="#EF4444" stroke-opacity="0.35" stroke-width="1"/>
+
+  <g clip-path="url(#ambClip)">
+    <rect x="6" y="6" width="540" height="176" rx="16" fill="url(#ambBg)"/>
+    <rect x="6" y="6" width="540" height="176" rx="16" fill="url(#ambGlow1)"/>
+    <rect x="6" y="6" width="540" height="176" rx="16" fill="url(#ambGlow2)"/>
+    <rect class="amb-sheen" x="6" y="6" width="120" height="176" fill="url(#ambSheen)"/>
+
+    <circle cx="482" cy="80" r="56" fill="none" stroke="#FCA5A5" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="482" cy="80" r="38" fill="#EF4444" fill-opacity="0.14"/>
+
+    <polygon points="30,24 35,29 30,34 25,29" fill="#F87171">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="1.8s" repeatCount="indefinite"/>
+    </polygon>
+    <text x="44" y="33" class="amb-mono" font-size="10.5" font-weight="700" fill="#FECACA" letter-spacing="1.6">EMERGENCY · REAL-TIME</text>
+
+    <!-- Completed Badge -->
+    <rect x="442" y="20" width="86" height="20" rx="10" fill="#F87171" fill-opacity="0.18" stroke="#FCA5A5" stroke-opacity="0.65" stroke-width="0.9"/>
+    <text x="485" y="33.5" text-anchor="middle" class="amb-mono" font-size="9.5" font-weight="700" fill="#FEF2F2" letter-spacing="0.8">COMPLETED</text>
+
+    <line x1="26" y1="46" x2="412" y2="46" stroke="#F87171" stroke-opacity="0.32" stroke-width="0.9"/>
+
+    <text x="26" y="83" class="amb-sans" font-size="25" font-weight="800" fill="#FFFFFF" letter-spacing="0.2">Ambulance Tracker</text>
+    <text x="26" y="111" class="amb-sans" font-size="13.5" font-weight="400" fill="#FEE2E2">Live emergency ambulance routing &amp; tracking system.</text>
+
+    <rect x="26" y="142" width="86" height="25" rx="12.5" fill="#F87171" fill-opacity="0.18" stroke="#F87171" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="69" y="158.5" text-anchor="middle" class="amb-mono" font-size="11" font-weight="600" fill="#FEF2F2">JavaScript</text>
+    <rect x="120" y="142" width="58" height="25" rx="12.5" fill="#FCA5A5" fill-opacity="0.18" stroke="#FCA5A5" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="149" y="158.5" text-anchor="middle" class="amb-mono" font-size="11" font-weight="600" fill="#FEF2F2">Maps</text>
+    <rect x="186" y="142" width="84" height="25" rx="12.5" fill="#EF4444" fill-opacity="0.18" stroke="#EF4444" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="228" y="158.5" text-anchor="middle" class="amb-mono" font-size="11" font-weight="600" fill="#FEF2F2">Real-Time</text>
+
+    <!-- Floating Cross / Location Pin Icon -->
+    <g class="amb-icon">
+      <g transform="translate(476, 84)">
+        <circle cx="0" cy="0" r="24" fill="#DC2626" fill-opacity="0.28" stroke="#FEE2E2" stroke-width="1.4"/>
+        <rect x="-4.5" y="-12" width="9" height="24" rx="2" fill="#FEF2F2"/>
+        <rect x="-12" y="-4.5" width="24" height="9" rx="2" fill="#FEF2F2"/>
+        <circle cx="0" cy="0" r="24" fill="none" stroke="#FCA5A5" stroke-width="1.2">
+          <animate attributeName="r" values="24;32;24" dur="2.2s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values="0.7;0;0.7" dur="2.2s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+    </g>
+
+    <text x="524" y="158.5" text-anchor="end" class="amb-mono" font-size="11.5" font-weight="700" fill="#FEF2F2">OPEN &#x2197;</text>
+  </g>
+
+  <rect x="6.75" y="6.75" width="538.5" height="174.5" rx="15.5" fill="none" stroke="url(#ambBorder)" stroke-width="1.5"/>
+</svg>
